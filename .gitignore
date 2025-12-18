@@ -1,0 +1,64 @@
+.DS_Store
+CLAUDE.md
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model cache
+models/
+*.bin
+*.pt
+*.pth
+
+# Data files (WSI formats)
+*.svs
+*.ndpi
+*.tiff
+*.tif
+*.mrxs
+
+# Output files
+*.csv
+output_*.png
+
+# uv
+.uv/
+uv.lock
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

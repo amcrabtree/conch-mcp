@@ -1,0 +1,47 @@
+[project]
+name = "conch-mcp"
+version = "0.1.0"
+description = "MCP server for H&E WSI analysis using the Mahmood Lab CONCH model"
+authors = [
+    {name = "Angela Crabtree", email = "angela.crabtree.88@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+    "openslide-python>=1.3.1",
+    "openslide-bin>=4.0.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "open-clip-torch>=2.20.0",
+    "huggingface-hub>=0.19.0",
+    "pandas>=2.0.0",
+    "tifffile>=2023.0.0",
+    "imagecodecs>=2023.0.0",
+    "conch @ git+https://github.com/mahmoodlab/CONCH@main",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+conch-mcp = "conch_mcp.server:main"
